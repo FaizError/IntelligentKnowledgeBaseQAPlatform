@@ -55,7 +55,7 @@
         <dependency>
             <groupId>io.jsonwebtoken</groupId>
             <artifactId>jjwt</artifactId>
-            <version>0.11.5</version>
+            <version>0.12.6</version>
         </dependency>
         <!-- AI：Spring AI OpenAI 兼容端点（对接 DeepSeek） -->
         <dependency>
